@@ -1,2 +1,3 @@
 # charonnmyleseau
-personal repository
+
+### About me
